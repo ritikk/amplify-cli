@@ -3,9 +3,9 @@ import { getPythonBinaryName } from './pyUtils';
 import { coerce, lt } from 'semver';
 import { execWithOutputAsString } from '@aws-amplify/amplify-cli-core';
 
-export const minPyVersion = coerce('3.8')!;
+export const minPyVersion = coerce('3.14')!;
 const pythonErrMsg =
-  'You must have python >= 3.8 installed and available on your PATH as "python3" or "python". It can be installed from https://www.python.org/downloads';
+  'You must have python >= 3.14 installed and available on your PATH as "python3" or "python". It can be installed from https://www.python.org/downloads';
 const pipenvErrMsg =
   'You must have pipenv installed and available on your PATH as "pipenv". It can be installed by running "pip3 install --user pipenv".';
 
